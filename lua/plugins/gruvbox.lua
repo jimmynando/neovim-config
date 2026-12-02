@@ -13,6 +13,6 @@ return {
         emphasis = false,
       },
     })
-    vim.cmd.colorscheme("gruvbox")
+    -- The colorscheme itself is applied by dye.nvim (see dye.lua).
   end,
 }
