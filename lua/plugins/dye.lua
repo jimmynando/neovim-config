@@ -12,6 +12,6 @@ return {
 
   opts = {
     default = "gruvbox", -- used until a theme is picked with :Dye
-    keymap = "<leader>tp",
+    keymap = "<leader>dd",
   },
 }
