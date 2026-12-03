@@ -20,6 +20,7 @@ Plugins are managed by [lazy.nvim](https://github.com/folke/lazy.nvim), which in
 - Copilot Chat (default model: Claude Haiku 5.5)
 - Markdown Preview (live preview in the browser)
 - [nanquim.nvim](https://github.com/jimmynando/nanquim.nvim) (Markdown rendered inside the buffer, with image previews)
+- [dye.nvim](https://github.com/jimmynando/dye.nvim) (colorscheme picker with live preview, remembers your pick)
 
 ## Keymaps
 The leader key is `Space`.
@@ -75,6 +76,17 @@ Renders Markdown inside the buffer. Markdown files are rendered as soon as they 
 ```
 
 Commands: `:Nanquim` (toggle), `:Nanquim enable`, `:Nanquim disable`, `:Nanquim image`
+
+### Dye
+Opens a popup with all installed colorschemes. Moving through the list previews each one, and the theme you pick is applied again on every startup. The keymap is set by `keymap` in `lua/plugins/dye.lua`.
+
+```text
+<leader> + dd -> Pick a colorscheme
+```
+
+Inside the popup: `j`/`k` (or arrows) preview, `Enter` keeps the theme, `Esc`/`q` cancels.
+
+Command: `:Dye`
 
 ## Requirements
 - Neovim 0.11 or newer (required by nanquim)
